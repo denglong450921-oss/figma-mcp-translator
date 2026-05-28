@@ -3,3 +3,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-05-28T15:42	5533d14	figma-mcp-translator	67.7	73.1	keep	检查点设计	添加 4 个 🔴 CHECKPOINT 标记（Step 1-4）	dry_run
 2026-05-28T15:44	4eef7a1	figma-mcp-translator	73.1	79.0	keep	反例黑名单	添加 ❌ Common Mistakes 表（6 个反例）	dry_run
 2026-05-28T15:46	985e1db	figma-mcp-translator	79.0	81.4	keep	失败模式编码	将 Troubleshooting 升级为三段式 fallback 表	dry_run
+2026-05-28T15:48	f7b439f	figma-mcp-translator	82.1	83.3	keep	整体架构	添加导航表 + 压缩文件至 150% 限制内	dry_run
