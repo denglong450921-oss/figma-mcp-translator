@@ -179,23 +179,16 @@ Each file has the structure:
 | 5 | **Add partial translations to JSON (only some keys filled)** | Untranslated keys will silently fall through, leaving those nodes in English | Complete all translations in the JSON before running the script |
 | 6 | **Expect figma-mcp-go to work without the Figma plugin running** | `set_text` requires the plugin bridge; only `scan` works without it | Verify the plugin is running in Figma Desktop before translating |
 
-## Troubleshooting
+## Troubleshooting — Fallback Reference
 
-### "No result" or empty response
-- **Cause**: The Figma plugin is not running in Figma Desktop
-- **Fix**: Open Figma Desktop → open the file → Plugins → figma-mcp-go → Run
-
-### Some nodes not translated
-- **Cause 1**: The Figma layer NAME doesn't match any key in `shortTexts`
-- **Cause 2**: The text content doesn't start with any `match` string in `longTexts`
-- **Fix**: Run `scan_text_nodes` to see the actual NAME and characters, then add the missing entry
-
-### set_text returns error
-- **Cause**: Font not loaded (figma-mcp-go handles this automatically but might fail for some fonts)
-- **Fix**: Try again — sometimes retrying works
-
-### Rate limiting
-- **Not applicable!** figma-mcp-go uses a plugin bridge, not the Figma REST API. No rate limits.
+| Trigger Condition | First-Aid Fix | Fallback If Still Fails |
+|------------------|---------------|------------------------|
+| `search_nodes` returns empty or "No result" | Verify Figma plugin is running: Figma Desktop → Plugins → figma-mcp-go → Run | Restart the plugin; if still empty, check that you are in the correct Figma file |
+| `scan_text_nodes` returns fewer nodes than expected | Some text may be in nested frames. Run `scan_text_nodes` on the parent frame instead | Use `search_nodes` with a broader query to locate text-bearing sub-frames |
+| Some nodes remain in English after translation | Check if layer NAME matches a `shortTexts` key; check if characters start with a `longTexts` prefix | Run `scan_text_nodes` to compare actual NAME/characters against the JSON file, then add missing entries |
+| `set_text` returns an error | Font may not be loaded. Retry the command — figma-mcp-go auto-loads fonts on retry | If retry fails, open Figma Desktop and manually select the target text layer, then re-run the plugin |
+| `set_text` succeeds but Figma shows old text | Figma may be caching the display. Close and reopen the Figma file | Select a different frame in Figma, then switch back to force a re-render |
+| Rate limiting errors | Not applicable — figma-mcp-go uses a plugin bridge, not the REST API. No rate limits exist | If you see rate limit errors, verify you are using figma-mcp-go and not the Figma REST API |
 
 ## Important Notes
 
