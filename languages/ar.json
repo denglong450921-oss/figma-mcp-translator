@@ -1,0 +1,94 @@
+{
+  "language": "Arabic",
+  "code": "ar",
+  "label": "العربية",
+  "shortTexts": {
+    "✨ Store introduction": "✨ مقدمة المتجر",
+    "✨ Invitation rewards": "✨ مكافآت الدعوة",
+    "✨ Subordinate Task Management Commission": "✨ عمولة إدارة مهام المرؤوسين",
+    "✨ Apply for promotion position": "✨ التقدم للترقية",
+
+    "Nota": "الفئة",
+    "Validity period": "مدة الصلاحية",
+    "Commission ratio": "نسبة العمولة",
+    "Quantity on shelves": "كمية المنتجات",
+
+    "Experience store": "متجر تجريبي",
+    "micro shop": "متجر مصغر",
+    "small shop": "متجر صغير",
+    "medium sized store": "متجر متوسط",
+    "High-end store": "متجر راقي",
+    "flagship store": "متجر رئيسي",
+    "specialty store": "متجر متخصص",
+    "shopping center": "مركز تسوق",
+    "Supreme VIP Store": "متجر VIP الأعلى",
+    "Regional agency": "وكالة إقليمية",
+    "Global agents": "وكلاء عالميون",
+
+    "Invitation bonus": "مكافأة الدعوة",
+    "Reward ratio": "نسبة المكافأة",
+
+    "Company positions": "مناصب الشركة",
+    "Team Size": "حجم الفريق",
+    "Promotion monthly salary": "الراتب الشهري (USD)",
+
+    "Regional Assistant": "مساعد إقليمي",
+    "Regional Supervisor": "مشرف إقليمي",
+    "City Manager": "مدير مدينة",
+    "Regional Manager": "مدير إقليمي",
+    "Regional Director": "مدير إقليمي",
+    "Regional General Manager": "مدير عام إقليمي",
+
+    "Free": "مجاني"
+  },
+  "longTexts": [
+    {
+      "match": "BKK is a multinational e-commerce company. Its main businesses include Tiktok store rental",
+      "replace": "BKK هي شركة تجارة إلكترونية متعددة الجنسيات. تشمل أعمالها الرئيسية تأجير متاجر TikTok، وتحليل بيانات TikTok، والترويج لمنتجات متاجر TikTok، وخدمات تشغيل وإدارة متاجر TikTok.\n\nنحن نقدم خدمات شاملة لفتح متاجر TikTok. إذا كنت ترغب في الانضمام إلى BKK وتصبح مالك متجر TikTok، يمكنك قراءة مقدمة المتجر أدناه بالتفصيل."
+    },
+    {
+      "match": "People who register through your invitation link are your A-level subordinates; you can get a recruitment bonus from A-level",
+      "replace": "الأشخاص الذين يسجلون عبر رابط الدعوة الخاص بك هم مرؤوسوك من المستوى A؛ يمكنك الحصول على مكافأة توظيف من مرؤوسي المستوى A (5% من إيجار متجر المرؤوس).\n\nالمرؤوسون الذين يسجلون عبر رابط دعوة مرؤوسيك من المستوى A هم مرؤوسوك من المستوى B؛ يمكنك الحصول على مكافأة توظيف من مرؤوسي المستوى B (3% من إيجار متجر المرؤوس).\n\nالأشخاص الذين يسجلون عبر رابط دعوة مرؤوسيك من المستوى B هم مرؤوسوك من المستوى C، ويمكنك الحصول على مكافأة توظيف من مرؤوسي المستوى C (1% من إيجار متجر المرؤوس)."
+    },
+    {
+      "match": "People who register through your invitation link are your A-level subordinates; you can get the task management fee from A-level",
+      "replace": "الأشخاص الذين يسجلون عبر رابط الدعوة الخاص بك هم مرؤوسوك من المستوى A؛ يمكنك الحصول على رسوم إدارة المهام من مرؤوسي المستوى A (5% من إيجار متجر المرؤوس).\n\nالمرؤوسون الذين يسجلون عبر رابط دعوة مرؤوسيك من المستوى A هم مرؤوسوك من المستوى B؛ يمكنك الحصول على رسوم إدارة المهام من مرؤوسي المستوى B (3% من إيجار متجر المرؤوس).\n\nالأشخاص الذين يسجلون عبر رابط دعوة مرؤوسيك من المستوى B هم مرؤوسوك من المستوى C، ويمكنك الحصول على رسوم إدارة المهام من مرؤوسي المستوى C (1% من إيجار متجر المرؤوس)."
+    },
+    {
+      "match": "The rent of all levels of stores will be refunded one year after the contract ex",
+      "replace": "سيتم رد إيجار المتاجر من جميع المستويات إليك بعد انتهاء العقد. المتاجر من المستويات الأخرى تفتح الواحدة تلو الأخرى."
+    },
+    {
+      "match": "Note: BKK reserves the right to adjust each store owner's salary, commission, cr",
+      "replace": "ملاحظة: تحتفظ BKK بالحق في تعديل راتب وعمولة ودرجة الائتمان والمزايا وما إلى ذلك لكل مالك متجر بناءً على موقف كل موظف من العمل."
+    },
+    {
+      "match": "Note: BKK reserves the right of final interpretation",
+      "replace": "ملاحظة: تحتفظ BKK بالحق في التفسير النهائي. يتم حساب الراتب الأساسي بالعملة المحلية، وسيتم الدفع وفقاً لإرشادات عقد مدير الفريق."
+    },
+    {
+      "match": "15 ABC-level (official store owners)",
+      "replace": "15 من المستوى ABC (أصحاب متاجر رسميين)"
+    },
+    {
+      "match": "50 ABC level (official store owners)",
+      "replace": "50 من المستوى ABC (أصحاب متاجر رسميين)"
+    },
+    {
+      "match": "160 ABC level (official store owners)",
+      "replace": "160 من المستوى ABC (أصحاب متاجر رسميين)"
+    },
+    {
+      "match": "360 ABC level (official store owners)",
+      "replace": "360 من المستوى ABC (أصحاب متاجر رسميين)"
+    },
+    {
+      "match": "700 ABC level (official store owners)",
+      "replace": "700 من المستوى ABC (أصحاب متاجر رسميين)"
+    },
+    {
+      "match": "2000 ABC level (official store owners)",
+      "replace": "2000 من المستوى ABC (أصحاب متاجر رسميين)"
+    }
+  ]
+}

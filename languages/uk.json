@@ -1,0 +1,94 @@
+{
+  "language": "Ukrainian",
+  "code": "uk",
+  "label": "Українська",
+  "shortTexts": {
+    "✨ Store introduction": "✨ Вступ до магазину",
+    "✨ Invitation rewards": "✨ Винагороди за запрошення",
+    "✨ Subordinate Task Management Commission": "✨ Комісія з управління завданнями підлеглих",
+    "✨ Apply for promotion position": "✨ Подати заявку на підвищення",
+
+    "Nota": "КАТЕГОРІЯ",
+    "Validity period": "ТЕРМІН ДІЇ",
+    "Commission ratio": "СТАВКА КОМІСІЇ",
+    "Quantity on shelves": "КІЛЬКІСТЬ ТОВАРІВ",
+
+    "Experience store": "Ознайомчий магазин",
+    "micro shop": "Мікро-магазин",
+    "small shop": "Малий магазин",
+    "medium sized store": "Середній магазин",
+    "High-end store": "Преміум-магазин",
+    "flagship store": "Флагманський магазин",
+    "specialty store": "Спеціалізований магазин",
+    "shopping center": "Торговий центр",
+    "Supreme VIP Store": "Supreme VIP Магазин",
+    "Regional agency": "Регіональне агентство",
+    "Global agents": "Глобальні агенти",
+
+    "Invitation bonus": "Запрошення",
+    "Reward ratio": "Коефіцієнт винагороди",
+
+    "Company positions": "Посади компанії",
+    "Team Size": "Розмір команди",
+    "Promotion monthly salary": "Місячна зарплата (USD)",
+
+    "Regional Assistant": "Регіональний асистент",
+    "Regional Supervisor": "Регіональний супервайзер",
+    "City Manager": "Міський менеджер",
+    "Regional Manager": "Регіональний менеджер",
+    "Regional Director": "Регіональний директор",
+    "Regional General Manager": "Регіональний генеральний менеджер",
+
+    "Free": "Безкоштовно"
+  },
+  "longTexts": [
+    {
+      "match": "BKK is a multinational e-commerce company. Its main businesses include Tiktok store rental",
+      "replace": "BKK — це міжнародна e-commerce компанія. Її основний бізнес включає оренду магазинів TikTok, аналіз даних TikTok, просування товарів у магазинах TikTok, а також послуги з управління та ведення магазинів TikTok.\n\nМи надаємо комплексні послуги з відкриття магазинів TikTok. Якщо ви хочете приєднатися до BKK і стати власником магазину TikTok, ви можете детально ознайомитися зі вступом до магазину нижче."
+    },
+    {
+      "match": "People who register through your invitation link are your A-level subordinates; you can get a recruitment bonus from A-level",
+      "replace": "Люди, які реєструються за вашим запрошенням, є вашими підлеглими рівня A; ви можете отримати бонус за залучення підлеглих рівня A (5% від орендної плати магазину підлеглого).\n\nПідлеглі, які реєструються за запрошенням ваших підлеглих рівня A, є вашими підлеглими рівня B; ви можете отримати бонус за залучення підлеглих рівня B (3% від орендної плати магазину підлеглого).\n\nЛюди, які реєструються за запрошенням ваших підлеглих рівня B, є вашими підлеглими рівня C, і ви можете отримати бонус за залучення підлеглих рівня C (1% від орендної плати магазину підлеглого)."
+    },
+    {
+      "match": "People who register through your invitation link are your A-level subordinates; you can get the task management fee from A-level",
+      "replace": "Люди, які реєструються за вашим запрошенням, є вашими підлеглими рівня A; ви можете отримати комісію за управління завданнями від підлеглих рівня A (5% від орендної плати магазину підлеглого).\n\nПідлеглі, які реєструються за запрошенням ваших підлеглих рівня A, є вашими підлеглими рівня B; ви можете отримати комісію за управління завданнями від підлеглих рівня B (3% від орендної плати магазину підлеглого).\n\nЛюди, які реєструються за запрошенням ваших підлеглих рівня B, є вашими підлеглими рівня C, і ви можете отримати комісію за управління завданнями від підлеглих рівня C (1% від орендної плати магазину підлеглого)."
+    },
+    {
+      "match": "The rent of all levels of stores will be refunded one year after the contract ex",
+      "replace": "Орендна плата за магазини всіх рівнів буде повернена вам після закінчення терміну дії договору. Магазини інших рівнів відкриваються один за одним."
+    },
+    {
+      "match": "Note: BKK reserves the right to adjust each store owner's salary, commission, cr",
+      "replace": "Примітка: BKK залишає за собою право коригувати заробітну плату, комісію, кредитний рейтинг, пільги тощо кожного власника магазину на основі ставлення до роботи кожного працівника."
+    },
+    {
+      "match": "Note: BKK reserves the right of final interpretation",
+      "replace": "Примітка: BKK залишає за собою право остаточного тлумачення. Базова заробітна плата розраховується в місцевій валюті, а виплати здійснюються відповідно до умов договору керівника команди."
+    },
+    {
+      "match": "15 ABC-level (official store owners)",
+      "replace": "15 рівнів ABC (офіційні власники магазинів)"
+    },
+    {
+      "match": "50 ABC level (official store owners)",
+      "replace": "50 рівнів ABC (офіційні власники магазинів)"
+    },
+    {
+      "match": "160 ABC level (official store owners)",
+      "replace": "160 рівнів ABC (офіційні власники магазинів)"
+    },
+    {
+      "match": "360 ABC level (official store owners)",
+      "replace": "360 рівнів ABC (офіційні власники магазинів)"
+    },
+    {
+      "match": "700 ABC level (official store owners)",
+      "replace": "700 рівнів ABC (офіційні власники магазинів)"
+    },
+    {
+      "match": "2000 ABC level (official store owners)",
+      "replace": "2000 рівнів ABC (офіційні власники магазинів)"
+    }
+  ]
+}
