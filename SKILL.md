@@ -168,6 +168,17 @@ Each file has the structure:
      --frame-id <FRAME_ID> --lang zh
    ```
 
+## ❌ Common Mistakes — What NOT to Do
+
+| # | Anti-Pattern | Why It Fails | Correct Approach |
+|---|-------------|-------------|------------------|
+| 1 | **Edit JSON language files while translation is running** | Changes won't be picked up mid-session; may cause file corruption | Edit JSON first, save, then run `translate.py` |
+| 2 | **Reuse `--frame-id` from a different Figma file** | Frame IDs are file-specific; wrong ID → `set_text` targets random nodes | Always run `search_nodes` to get the current frame ID for the intended file |
+| 3 | **Translate all nodes blindly without reviewing scan output** | Some nodes may be placeholders, system UI, or non-translatable labels | Review the scan output first; skip nodes that should stay in English |
+| 4 | **Mix multiple languages in one `translate.py` run** | The script handles one language per invocation; overwrites previous translation | Run the script once per language in separate sessions |
+| 5 | **Add partial translations to JSON (only some keys filled)** | Untranslated keys will silently fall through, leaving those nodes in English | Complete all translations in the JSON before running the script |
+| 6 | **Expect figma-mcp-go to work without the Figma plugin running** | `set_text` requires the plugin bridge; only `scan` works without it | Verify the plugin is running in Figma Desktop before translating |
+
 ## Troubleshooting
 
 ### "No result" or empty response

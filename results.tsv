@@ -1,2 +1,3 @@
 timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-05-28T15:40	baseline	figma-mcp-translator	-	67.7	baseline	-	初始评估（基线）	dry_run
+2026-05-28T15:42	5533d14	figma-mcp-translator	67.7	73.1	keep	检查点设计	添加 4 个 🔴 CHECKPOINT 标记（Step 1-4）	dry_run
