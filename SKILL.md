@@ -1,6 +1,6 @@
 ---
 name: "figma-mcp-translator"
-description: "Translates Figma frame text to multiple languages (Ukrainian, Arabic, Russian) using figma-mcp-go. Invoke when user wants to translate a Figma design to another language directly via MCP."
+description: "Translates Figma frame text to multiple languages (Ukrainian, Arabic, Russian) using figma-mcp-go. Invoke when user wants to translate a Figma design to another language directly via MCP. Trigger words: translation, translate language, Figma translate, translate frame, multilingual translate, change language, text replace, Figma text, bkk translation, figma-mcp-go translate, 翻译Figma, 多语言翻译, 替换文字, Figma文本翻译."
 ---
 
 # Figma MCP Translator
