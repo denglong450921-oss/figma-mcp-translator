@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "prompt": "Translate my Figma design bkk_UK to Ukrainian. The frame ID is 585:2.",
+    "expected": "跑通完整流程：加载 uk.json → scan_text_nodes(585:2) → 匹配翻译 → 批量 set_text → 验证。所有文本节点翻译为乌克兰语，数值类（价格、百分比）跳过。"
+  },
+  {
+    "id": 2,
+    "prompt": "Help me translate my Figma frame bkk_russia to Russian. I need to find the frame first.",
+    "expected": "先通过 search_nodes 查找 'bkk_russia' 获取 frame ID，然后用 translate.py 以 --lang ru 执行翻译。强调搜索→翻译的完整两步工作流。"
+  },
+  {
+    "id": 3,
+    "prompt": "I need to add Spanish language support for my Figma designs. How do I do that?",
+    "expected": "按照 'How to Add a New Language' 章节指引：创建 es.json（复制 ru.json 结构），翻译所有 shortTexts 和 longTexts 的值，然后运行 translate.py --lang es。需要给出具体步骤和文件模板。"
+  }
+]

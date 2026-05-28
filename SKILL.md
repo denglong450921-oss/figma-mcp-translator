@@ -60,6 +60,8 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_nod
 
 The response includes the frame `id`, `name`, `type`, and dimensions (`width x height`).
 
+> 🔴 **CHECKPOINT**: Verify the returned frame ID matches the target frame. Wrong frame ID → empty or wrong translation results. If the ID is wrong, refine the search query and retry Step 1.
+
 ### Step 2: Scan all text nodes
 
 ```bash
@@ -70,6 +72,8 @@ This returns every text node with its:
 - `id` — used as the target for `set_text`
 - `name` — Figma layer name (matched against `shortTexts`)
 - `characters` — the actual displayed text (prefix-matched against `longTexts`)
+
+> 🔴 **CHECKPOINT**: Scan the output for any unexpected English-only nodes. If you spot text that should be translated but is missing from the dictionaries, add entries to the JSON language file before proceeding. Running the script without complete dictionaries will leave those nodes untranslated.
 
 ### Step 3: Batch translate
 
@@ -84,9 +88,11 @@ The script automates:
 3. Sending all `set_text` JSON-RPC calls through a single pipe
 4. Verifying the result
 
+> 🔴 **CHECKPOINT**: Confirm that `--frame-id` and `--lang` are correct before execution. Translating with the wrong language code or frame ID requires a full redo. If the script reports set_text errors, check that the figma-mcp-go plugin is running in Figma Desktop.
+
 ### Step 4: Verify
 
-The script auto-verifies, or run manually:
+The script auto-verifies after translation. If you ran without the script, verify manually:
 ```bash
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"scan_text_nodes","arguments":{"nodeId":"<FRAME_ID>"}}}' | npx -y @vkhanhqui/figma-mcp-go 2>/dev/null | python3 -c "
 import sys, json
@@ -105,6 +111,11 @@ for n in text['textNodes']:
 print(f'\\nEnglish nodes remaining: {eng}')
 "
 ```
+
+> 🔴 **CHECKPOINT**: If English nodes remain, check whether they are:
+> - Numerical values (prices, percentages) → intentionally skipped, no action needed
+> - Missing dictionary entries → add to the JSON language file, then re-run Step 3
+> - Nodes that Figma truncated differently → adjust the `match` prefix in the JSON file
 
 ## Matching Algorithm
 
