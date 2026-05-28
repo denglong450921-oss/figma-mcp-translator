@@ -1,6 +1,6 @@
 ---
 name: "figma-mcp-translator"
-description: "Translates Figma frame text to multiple languages (Ukrainian, Arabic, Russian) using figma-mcp-go. Invoke when user wants to translate a Figma design to another language directly via MCP. Trigger words: translation, translate language, Figma translate, translate frame, multilingual translate, change language, text replace, Figma text, bkk translation, figma-mcp-go translate, 翻译Figma, 多语言翻译, 替换文字, Figma文本翻译."
+description: "Translates Figma frame text to multiple languages (Ukrainian, Arabic, Russian) using figma-mcp-go. Invoke when user wants to translate a Figma design to another language directly via MCP. Triggers: translation, translate language, Figma translate, translate frame, multilingual, change language, text replace, Figma text, bkk translation, figma-mcp-go translate, 翻译Figma, 多语言翻译, 替换文字, Figma文本翻译."
 ---
 
 # Figma MCP Translator
@@ -19,6 +19,18 @@ figma-mcp-translator/
 └── scripts/
     └── translate.py            # Bundled batch-translation tool
 ```
+
+## Quick Navigation
+
+| If you want to... | Go to... |
+|---|---|
+| Set up the tool | [Prerequisites](#prerequisites) |
+| Translate right now | [Quick Start](#quick-start) |
+| Follow step-by-step | [Workflow (Manual)](#workflow-manual) |
+| Add a language | [How to Add a Language](#how-to-add-a-new-language) |
+| Fix a problem | [Troubleshooting](#troubleshooting--fallback-reference) |
+| Avoid mistakes | [Common Mistakes](#-common-mistakes--what-not-to-do) |
+| Understand the logic | [Matching Algorithm](#matching-algorithm) |
 
 ## Prerequisites
 
@@ -60,7 +72,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_nod
 
 The response includes the frame `id`, `name`, `type`, and dimensions (`width x height`).
 
-> 🔴 **CHECKPOINT**: Verify the returned frame ID matches the target frame. Wrong frame ID → empty or wrong translation results. If the ID is wrong, refine the search query and retry Step 1.
+> 🔴 **CHECKPOINT**: Verify frame ID matches the target. If wrong, refine search and retry.
 
 ### Step 2: Scan all text nodes
 
@@ -73,7 +85,7 @@ This returns every text node with its:
 - `name` — Figma layer name (matched against `shortTexts`)
 - `characters` — the actual displayed text (prefix-matched against `longTexts`)
 
-> 🔴 **CHECKPOINT**: Scan the output for any unexpected English-only nodes. If you spot text that should be translated but is missing from the dictionaries, add entries to the JSON language file before proceeding. Running the script without complete dictionaries will leave those nodes untranslated.
+> 🔴 **CHECKPOINT**: Review scan output for untranslated nodes. If some text is missing from dictionaries, add JSON entries before proceeding.
 
 ### Step 3: Batch translate
 
@@ -88,7 +100,7 @@ The script automates:
 3. Sending all `set_text` JSON-RPC calls through a single pipe
 4. Verifying the result
 
-> 🔴 **CHECKPOINT**: Confirm that `--frame-id` and `--lang` are correct before execution. Translating with the wrong language code or frame ID requires a full redo. If the script reports set_text errors, check that the figma-mcp-go plugin is running in Figma Desktop.
+> 🔴 **CHECKPOINT**: Confirm `--frame-id` and `--lang` are correct. Wrong values require a full redo. If set_text errors occur, check the plugin is running.
 
 ### Step 4: Verify
 
@@ -112,10 +124,7 @@ print(f'\\nEnglish nodes remaining: {eng}')
 "
 ```
 
-> 🔴 **CHECKPOINT**: If English nodes remain, check whether they are:
-> - Numerical values (prices, percentages) → intentionally skipped, no action needed
-> - Missing dictionary entries → add to the JSON language file, then re-run Step 3
-> - Nodes that Figma truncated differently → adjust the `match` prefix in the JSON file
+> 🔴 **CHECKPOINT**: If English nodes remain → check if numerical (skip), missing dictionary (add entry, re-run), or Figma truncation (adjust match prefix).
 
 ## Matching Algorithm
 
